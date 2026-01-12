@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+}
+
+.mainheadingback {
+    background-color: rgba(0, 0, 0, 0.938);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.mainheadtext {
+    color: rgb(9, 138, 37);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+.headlist {
+    display: flex;
+    list-style-type: none;
+}
+
+.headlistitems {
+    margin: 10px;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+}
+
+a:hover {   
+    text-decoration: underline;
+    font-size: 20px;
+}
+
+.fullpage {
+    background-color: black;
+    width: auto;
+}
+
+.secondpage {
+    display: flex;
+    padding: 10px;
+    align-items: center;
+}
+
+.secongpageback {
+    margin: 10px;
+    text-align: center;
+}
+
+.mainpara {
+    color: white;
+    font-size: 25px;
+    padding: 25px;
+    font-family: 'Arbutus Slab';
+}
+
+.mainheading {
+    color: lightgreen;
+    font-family: 'Arbutus Slab';
+    font-size: 65px;
+    padding: 25px;
+}
+
+.button {
+    background-color: lightgreen;
+    color: white;
+    padding: 15px;
+    border: 1px solid black;
+    border-radius: 20px;
+    text-align: center;
+}
+.texttechincal {
+    color: white;
+    font-family: 'Arbutus Slab';
+    font-size: 35px;
+}
+.techicalboxes {
+    color: white;
+    margin: 20px;
+    background-color: rgb(110, 48, 110);
+    box-shadow: 50px;
+    text-align: center;
+    border-radius: 20px;
+    padding: 10px;
+    width: 350px;
+    animation-name: jashu;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count: 3;
+}
+.techboximage {
+    height: 150px;
+    width: 100px;
+}
+.techboxadj {
+    display: flex;
+    justify-content: space-around;
+}
+@keyframes jashu {
+   from{transform: rotate(0deg);}
+   to{transform: rotate(360deg);}
+}
+.fulltech {
+    padding: 15px;
+}
+.techicalboxes:hover {
+    transform: scale(1.2);
+}
